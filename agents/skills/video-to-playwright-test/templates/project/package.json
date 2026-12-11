@@ -1,0 +1,25 @@
+{
+  "name": "{{NAME_LOWER}}-playwright",
+  "version": "1.0.0",
+  "description": "Playwright automation tests for {{NAME}} (Business Central / LS Central)",
+  "main": "index.js",
+  "scripts": {
+    "auth": "playwright test --project=setup{{ENV}}",
+    "test": "playwright test --project={{NAME}}{{ENV}} --workers=1 --retries=0 --reporter=list",
+    "audit": "powershell -NoProfile -ExecutionPolicy Bypass -File ../../Playwright_Skills/skills/video-to-playwright-test/audit-project.ps1 -Project .",
+    "helpers:scan": "powershell -NoProfile -ExecutionPolicy Bypass -File ../../Playwright_Skills/skills/video-to-playwright-test/scan-helpers.ps1 -Project ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.3.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "playwright": "^1.65.2",
+    "yaml": "^2.9.0"
+  }
+}

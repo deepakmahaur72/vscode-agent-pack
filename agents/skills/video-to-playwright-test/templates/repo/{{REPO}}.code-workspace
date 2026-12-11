@@ -1,0 +1,11 @@
+{
+  "folders": [
+    {      "path": "./playwright"    },
+    {      "path": "../Playwright_Skills"    }
+  ],
+  "settings": {
+    "chat.agentSkillsLocations": {
+      "../Playwright_Skills/skills": true
+    }
+  }
+}

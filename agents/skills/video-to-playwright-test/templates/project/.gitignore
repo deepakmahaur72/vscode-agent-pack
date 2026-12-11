@@ -1,0 +1,18 @@
+# Dependencies and reports
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+test-results.json
+results.xml
+
+# Secrets and sessions: never commit
+.env
+.env.local
+.auth/*
+!.auth/.gitkeep
+
+# Downloads made by tests
+tests/downloads/*
+!tests/downloads/.gitkeep
